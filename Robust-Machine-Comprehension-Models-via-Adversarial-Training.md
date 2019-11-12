@@ -3,6 +3,8 @@ By Yicheng Wang and Mohit Bansal.
 **TL;DL:)**
 
 Authors train BERT-based state of the art model on various various sets that include adversarial examples in various ways. They found that training on adversarially-enhanced variants of SquaDs helps increase robustness (not tricked easily by distractors). Also, priming input with semantic enhancement helps with performance.
+
+
 **1. Introduction**
 
 In 2017, Jiang and Lang introduced AddSent algorithm to enhance the base SQuaD dataset to enhance/generate adversarial enhancement to fool models specifically designed for the Q-A tasks. This method failed because "specificity of the AddSent algorithm along with the lack of
