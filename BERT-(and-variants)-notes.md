@@ -1,8 +1,8 @@
 !["BERT"](https://miro.medium.com/max/300/0*2XpE-VjhhLGkFDYg.jpg "BERT")
 # What is BERT?
-* BERT is a method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus (like Wikipedia), and then use that model for downstream NLP tasks that we care about (like question answering). BERT is the first unsupervised, deeply bidirectional system for pre-training NLP.
+* BERT is a method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus (like Wikipedia), and then use that model for downstream NLP tasks that we care about (like question answering). BERT is the first self-supervised, deeply bidirectional system for pre-training NLP.
 
-* Unsupervised means that BERT was trained using only a plain text corpus, which is important because an enormous amount of plain text data is publicly available on the web in many languages.
+* Self-supervised means that BERT was trained using only a plain text corpus, which is important because an enormous amount of plain text data is publicly available on the web in many languages.
 
 * Pre-trained representations can also either be context-free or contextual, and contextual representations can further be unidirectional or bidirectional. **Context-free models** (rule-based??) such as **word2vec** or **GloVe** generate a single "word embedding" representation for each word in the vocabulary, so bank would have the same representation in bank deposit and river bank. Contextual models instead generate a representation of each word that is based on the other words in the sentence.
 
@@ -21,7 +21,6 @@
 # Pre-Training
 * BERT pre-trains on Masked Language Model (MLM) and Next Sentence Prediction (NSP) losses
 * For specific NLP tasks like QnA, an additional layer is usually placed onto the model and then Fine Tuning technique is applied to update weights in all layers
-    * Potentially not the final layer - need to clear up with prof: https://stats.stackexchange.com/questions/255364/fine-tuning-vs-joint-training-vs-feature-extraction
 * ALBERT replace NSP with Sentence Order Prediction (SOP) loss; more difficult than NSP, so pre-trained model performs better
 
 # Parameters
