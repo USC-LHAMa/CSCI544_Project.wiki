@@ -24,9 +24,13 @@ Applied on CharCNN-LSTM on the AG-news dataset with 120K training and 7600 testi
 
 Method Misc. error Success rate
 Baseline                     8.27% 98.16%
+
 Adv-tr (Miyato et al., 2017) 8.03% 87.43%
+
 Adv-tr (black-box)           8.60% 95.63%
+
 **Adv-tr (white-box)**           7.65% 69.32%
+
 Table 2: Comparison based on misclassification
 
 Observe the clear drop in performance.
