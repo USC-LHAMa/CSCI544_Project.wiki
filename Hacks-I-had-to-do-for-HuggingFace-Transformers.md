@@ -27,10 +27,8 @@
 # Code Changes
 * Comment out references in `run_squad.py` to `torch.distributed.barrier()`
 * Reference the warmup class in `run_squad.py` with `from transformers import WarmupLinearSchedule as get_linear_schedule_with_warmup`
-* Comment out in `utils_squad.py` lines 150-152; weird logic with SQuAD 2.0 and not allowing multi. answers for unanswerable questions
 * Change instantiation of scheduler in `run_squad.py` to `scheduler = get_linear_schedule_with_warmup(optimizer, args.warmup_steps, t_total)` (line ~105)
 
 # Reference Links
 * distributed: https://github.com/facebookresearch/maskrcnn-benchmark/issues/257
 * Warmup class: https://github.com/huggingface/transformers/issues/1837
-* Number of answers issue: https://github.com/huggingface/transformers/issues/554
