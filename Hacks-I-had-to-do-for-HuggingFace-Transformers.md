@@ -1,5 +1,6 @@
 # High-Level Steps
 * `git clone https://github.com/huggingface/transformers`
+* Create `python3.7 venv`, install the `huggingface` and `torch`, install from `requirements.txt`, `requirements-dev.txt`, and other required packages as errors were shown...
 * Code fix-ups
 * Python command
 * Let'er train!
